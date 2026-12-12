@@ -1,3 +1,5 @@
+![KINGDOM HEARTS Dark Road - Patch FR](banniere.png)
+
 # KINGDOM HEARTS Dark Road - Patch FR
 
 **Découvrez pour la première fois KINGDOM HEARTS Dark Road intégralement en français !**
